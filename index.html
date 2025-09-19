@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> Vedhamani_website</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent: #0ea5a4; /* teal */
+      --muted:#6b7280;
+      --bg:#f8fafc;
+      --card:#ffffff;
+      --radius:14px;
+      --maxw:1000px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#0f172a;background:linear-gradient(180deg,#f8fafc 0%, #eef2f6 100%)}
+    a{color:var(--accent);text-decoration:none}
+    header{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;max-width:var(--maxw);margin:18px auto}
+    .brand{font-weight:700;letter-spacing:0.4px}
+    nav a{margin-left:18px;font-weight:600;color:#0f172a;opacity:.85}
+    .container{max-width:var(--maxw);margin:12px auto;padding:20px}
+
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:28px;border-radius:var(--radius);background:var(--card);box-shadow:0 8px 24px rgba(11,22,39,0.06)}
+    .hero-inner{display:flex;gap:20px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:16px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:28px}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(11,22,39,0.04)}
+    .card h3{margin:0 0 8px}
+    ul.skills{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+    ul.skills li{background:#f1f5f9;padding:6px 10px;border-radius:999px;font-weight:600;color:#0f172a}
+
+    footer{max-width:var(--maxw);margin:28px auto;text-align:center;color:var(--muted);padding:10px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+      .hero-inner{flex-direction:row;align-items:center}
+    }
+    @media (max-width:520px){
+      header{padding:12px}
+      .hero{padding:16px}
+      .avatar{width:96px;height:96px;font-size:22px}
+      h1{font-size:22px}
+    }
+
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;font-weight:700}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">BWDA ARTS AND SCIENCE COLLEGE</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <img src="Screenshot_2025-09-15-06-56-07-613_com.miui.gallery-edit.jpg" alt="Vedhamani" width="300" height="200">
+        <div>
+          <h1><!-- EDIT: Replace this headline with your name / title -->Vedhamani D</h1>
+          <p class="lead"><!-- EDIT: Short intro about yourself. Keep 1–2 sentences. -->"Aspiring Data Scientist | Proficient in Python, SQL, and Machine Learning | Passionate about Data Analysis and Visualization".</p>
+          <p style="margin-top:12px"><a class="btn" href="#contact">Get in touch</a></p>
+        </div>
+      </div>
+
+      <div class="muted" style="margin-top:12px">
+        <!-- EDIT: Quick facts — change as needed -->
+        <strong>Location:</strong> villuppuram · <strong>Available:</strong> Freelance · <strong>Language:</strong> Tamil, English
+      </div>
+    </section>
+
+    <section id="about" class="grid" style="margin-top:22px">
+      <div class="card" style="grid-column:span 2">
+        <h3>About me</h3>
+        <p class="muted"><!-- EDIT: Write a few lines about what you do, study, goals, or projects. -->Degree-Pursuing UG degree department of computer science(BWDA Arts & science college-kolliyangunam) .</p>
+      </div>
+
+      <div class="card">
+        <h3>Contact</h3>
+        <p class="muted" id="contact"><!-- EDIT: Replace with your email or phone or remove for privacy -->Email: <a href="mailto:vedhamani081205@gmail.com">vedhamani081205@gmail.com</a></p>
+        <p class="muted">Phone: <!-- EDIT: phone number -->+91 9884680179</p>
+      </div>
+
+      <div class="card" style="grid-column:span 3">
+        <h3 id="skills">Skills & Tools</h3>
+        <ul class="skills">
+          <!-- EDIT: Replace or add skills -->
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>VSCode</li>
+          <li>Git (basic)</li>
+        </ul>
+      </div>
+
+      <div class="card" style="grid-column:span 3">
+        <h3>Rusume</h3>
+        <h4><a href="Vedhamani resume.pdf">Download</a></h4>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
